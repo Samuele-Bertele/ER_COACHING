@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "gym2",
+  "compatibility_date": "2026-07-28",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "ER_COACHING"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
