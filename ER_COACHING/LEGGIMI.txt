@@ -1,0 +1,29 @@
+ER COACHING — cartella pronta per la pubblicazione
+==================================================
+
+CONTENUTO
+  index.html            il sito (immagini gia incorporate, nessuna dipendenza)
+  og.jpg                anteprima 1200x630 per WhatsApp / Instagram / Telegram
+  favicon.png           icona del sito
+  apple-touch-icon.png  icona per "Aggiungi alla schermata Home" su iPhone
+  _headers              intestazioni di sicurezza e cache (solo Cloudflare)
+
+PUBBLICARE SU CLOUDFLARE PAGES (senza GitHub)
+  1. Crea un account su dash.cloudflare.com
+  2. Workers & Pages  ->  Create  ->  Pages  ->  Upload assets
+  3. Nome progetto: ercoaching   (diventa https://ercoaching.pages.dev)
+  4. Trascina QUESTA cartella (non lo zip) e premi Deploy
+
+IMPORTANTE
+  Se scegli un nome progetto diverso da "ercoaching", apri index.html
+  e sostituisci tutte le occorrenze di
+      https://ercoaching.pages.dev
+  con il tuo indirizzo. Senza questa modifica l'anteprima del link
+  su WhatsApp non mostra l'immagine.
+
+AGGIORNARE IL SITO
+  Stessa pagina del progetto -> Create new deployment -> ricarichi la cartella.
+
+DOMINIO PERSONALIZZATO (facoltativo, il dominio si paga ~10-15 EUR/anno)
+  Progetto -> Custom domains -> Set up a custom domain.
+  HTTPS e certificato sono inclusi e automatici.
